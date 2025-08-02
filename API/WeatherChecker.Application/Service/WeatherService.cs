@@ -53,24 +53,22 @@ namespace WeatherChecker.Application.Service
 
         private void SetRecommendation(ref Weather result)
         {
-            switch (result.WeatherCondition.ToLower()) {
-                case "sunny":
-                    result.Recommendation = "Don't forget to bring a hat";
-                    break;
-                case "rainy":
-                    result.Recommendation = "Don’t forget the umbrella";
-                    break;
+            if (result.WeatherCondition.ToLower() == "sunny")
+            {
+                result.Recommendation = "Don't forget to bring a hat";
             }
-
-            if(result.CurrentTemperature > 25)
+            if (result.CurrentTemperature > 25)
             {
                 result.Recommendation = "It’s a great day for a swim";
             }
-
             if (result.CurrentTemperature < 15 && (result.WeatherCondition.ToLower() == "rainy" || result.WeatherCondition.ToLower() == "snowing"))
             {
                 result.Recommendation = "Don't forget to bring a coat";
             }
+            if (result.WeatherCondition.ToLower() == "rainy")
+            {
+                result.Recommendation = "Don’t forget the umbrella";
+            } 
         }
 
         private void SetWeatherType(ref Weather result, CurrentWeather openWeatherResponse)
