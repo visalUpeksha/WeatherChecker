@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "YInEaUu3DnY=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\MSI THIN\\source\\repos\\WChecker\\WeatherChecker\\API\\WeatherChecker.Infrastructure\\WeatherChecker.Infrastructure.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\MSI THIN\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\9.0.7\\microsoft.extensions.dependencyinjection.abstractions.9.0.7.nupkg.sha512",
+    "C:\\Users\\MSI THIN\\.nuget\\packages\\microsoft.extensions.options\\9.0.7\\microsoft.extensions.options.9.0.7.nupkg.sha512",
+    "C:\\Users\\MSI THIN\\.nuget\\packages\\microsoft.extensions.primitives\\9.0.7\\microsoft.extensions.primitives.9.0.7.nupkg.sha512"
+  ],
+  "logs": []
+}

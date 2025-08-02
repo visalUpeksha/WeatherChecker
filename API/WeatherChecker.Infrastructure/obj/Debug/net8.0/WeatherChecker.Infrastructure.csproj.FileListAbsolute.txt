@@ -1,0 +1,17 @@
+C:\Users\MSI THIN\source\repos\WeatherChecker\WeatherChecker.Infrastructure\obj\Debug\net8.0\WeatherChecker.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\MSI THIN\source\repos\WeatherChecker\WeatherChecker.Infrastructure\obj\Debug\net8.0\WeatherChecker.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\MSI THIN\source\repos\WeatherChecker\WeatherChecker.Infrastructure\obj\Debug\net8.0\WeatherChecker.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\MSI THIN\source\repos\WeatherChecker\WeatherChecker.Infrastructure\obj\Debug\net8.0\WeatherChecker.Infrastructure.AssemblyInfo.cs
+C:\Users\MSI THIN\source\repos\WeatherChecker\WeatherChecker.Infrastructure\obj\Debug\net8.0\WeatherChecker.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\MSI THIN\source\repos\WeatherChecker\WeatherChecker.Infrastructure\bin\Debug\net8.0\WeatherChecker.Infrastructure.deps.json
+C:\Users\MSI THIN\source\repos\WeatherChecker\WeatherChecker.Infrastructure\bin\Debug\net8.0\WeatherChecker.Infrastructure.dll
+C:\Users\MSI THIN\source\repos\WeatherChecker\WeatherChecker.Infrastructure\bin\Debug\net8.0\WeatherChecker.Infrastructure.pdb
+C:\Users\MSI THIN\source\repos\WeatherChecker\WeatherChecker.Infrastructure\bin\Debug\net8.0\WeatherChecker.Application.dll
+C:\Users\MSI THIN\source\repos\WeatherChecker\WeatherChecker.Infrastructure\bin\Debug\net8.0\WeatherChecker.Domain.dll
+C:\Users\MSI THIN\source\repos\WeatherChecker\WeatherChecker.Infrastructure\bin\Debug\net8.0\WeatherChecker.Application.pdb
+C:\Users\MSI THIN\source\repos\WeatherChecker\WeatherChecker.Infrastructure\bin\Debug\net8.0\WeatherChecker.Domain.pdb
+C:\Users\MSI THIN\source\repos\WeatherChecker\WeatherChecker.Infrastructure\obj\Debug\net8.0\WeatherC.DF3184D5.Up2Date
+C:\Users\MSI THIN\source\repos\WeatherChecker\WeatherChecker.Infrastructure\obj\Debug\net8.0\WeatherChecker.Infrastructure.dll
+C:\Users\MSI THIN\source\repos\WeatherChecker\WeatherChecker.Infrastructure\obj\Debug\net8.0\refint\WeatherChecker.Infrastructure.dll
+C:\Users\MSI THIN\source\repos\WeatherChecker\WeatherChecker.Infrastructure\obj\Debug\net8.0\WeatherChecker.Infrastructure.pdb
+C:\Users\MSI THIN\source\repos\WeatherChecker\WeatherChecker.Infrastructure\obj\Debug\net8.0\ref\WeatherChecker.Infrastructure.dll

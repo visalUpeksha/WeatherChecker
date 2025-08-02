@@ -1,0 +1,39 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "WeatherChecker.Application/1.0.0": {
+        "dependencies": {
+          "WeatherChecker.Domain": "1.0.0"
+        },
+        "runtime": {
+          "WeatherChecker.Application.dll": {}
+        }
+      },
+      "WeatherChecker.Domain/1.0.0": {
+        "runtime": {
+          "WeatherChecker.Domain.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "WeatherChecker.Application/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "WeatherChecker.Domain/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

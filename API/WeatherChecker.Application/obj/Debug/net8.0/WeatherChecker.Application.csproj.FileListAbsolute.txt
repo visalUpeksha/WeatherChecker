@@ -1,0 +1,15 @@
+C:\Users\MSI THIN\source\repos\WeatherChecker\WeatherChecker.Application\obj\Debug\net8.0\WeatherChecker.Application.csproj.AssemblyReference.cache
+C:\Users\MSI THIN\source\repos\WeatherChecker\WeatherChecker.Application\obj\Debug\net8.0\WeatherChecker.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\MSI THIN\source\repos\WeatherChecker\WeatherChecker.Application\obj\Debug\net8.0\WeatherChecker.Application.AssemblyInfoInputs.cache
+C:\Users\MSI THIN\source\repos\WeatherChecker\WeatherChecker.Application\obj\Debug\net8.0\WeatherChecker.Application.AssemblyInfo.cs
+C:\Users\MSI THIN\source\repos\WeatherChecker\WeatherChecker.Application\obj\Debug\net8.0\WeatherChecker.Application.csproj.CoreCompileInputs.cache
+C:\Users\MSI THIN\source\repos\WeatherChecker\WeatherChecker.Application\bin\Debug\net8.0\WeatherChecker.Application.deps.json
+C:\Users\MSI THIN\source\repos\WeatherChecker\WeatherChecker.Application\bin\Debug\net8.0\WeatherChecker.Application.dll
+C:\Users\MSI THIN\source\repos\WeatherChecker\WeatherChecker.Application\bin\Debug\net8.0\WeatherChecker.Application.pdb
+C:\Users\MSI THIN\source\repos\WeatherChecker\WeatherChecker.Application\bin\Debug\net8.0\WeatherChecker.Domain.dll
+C:\Users\MSI THIN\source\repos\WeatherChecker\WeatherChecker.Application\bin\Debug\net8.0\WeatherChecker.Domain.pdb
+C:\Users\MSI THIN\source\repos\WeatherChecker\WeatherChecker.Application\obj\Debug\net8.0\WeatherC.F94E7C4F.Up2Date
+C:\Users\MSI THIN\source\repos\WeatherChecker\WeatherChecker.Application\obj\Debug\net8.0\WeatherChecker.Application.dll
+C:\Users\MSI THIN\source\repos\WeatherChecker\WeatherChecker.Application\obj\Debug\net8.0\refint\WeatherChecker.Application.dll
+C:\Users\MSI THIN\source\repos\WeatherChecker\WeatherChecker.Application\obj\Debug\net8.0\WeatherChecker.Application.pdb
+C:\Users\MSI THIN\source\repos\WeatherChecker\WeatherChecker.Application\obj\Debug\net8.0\ref\WeatherChecker.Application.dll

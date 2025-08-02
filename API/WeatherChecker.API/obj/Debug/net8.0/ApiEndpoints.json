@@ -1,0 +1,23 @@
+[
+  {
+    "ContainingType": "WeatherChecker.API.Controllers.WeatherController",
+    "Method": "GetAsync",
+    "RelativePath": "Weather",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "latitude",
+        "Type": "System.Double",
+        "IsRequired": false
+      },
+      {
+        "Name": "longitude",
+        "Type": "System.Double",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  }
+]
